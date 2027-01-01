@@ -1,5 +1,5 @@
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 line-length = 110
 
 [tool.ruff.lint.pydocstyle]
@@ -9,17 +9,17 @@ convention = "numpy"
 merge-helm-values = "merge_helm_values:main"
 
 [tool.poetry.dependencies]
-python = ">=3.10,<4.0"
+python = ">=3.11,<4.0"
 PyYAML = "6.0.5"
 "ruamel.yaml" = "0.19.1"
 
 [tool.poetry.group.dev.dependencies]
-prospector = { version = "1.20.1", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
+prospector = { version = "1.21.0", extras = ["with_bandit", "with_mypy", "with_pyroma", "with_ruff"] }
 prospector-profile-utils = "1.27.0"
 prospector-profile-duplicated = "1.12.0"
 types-PyYAML = "6.0.12.20261223"
-ruff = "0.17.6"
-pylint = "4.1.4"
+ruff = "0.17.8"
+pylint = "4.2.1"
 
 [tool.poetry-dynamic-versioning]
 enable = true
@@ -53,7 +53,6 @@ classifiers = [
     'Operating System :: OS Independent',
     'Programming Language :: Python',
     'Programming Language :: Python :: 3',
-    'Programming Language :: Python :: 3.10',
     'Programming Language :: Python :: 3.11',
     'Programming Language :: Python :: 3.12',
     'Programming Language :: Python :: 3.13',
@@ -64,7 +63,7 @@ authors = [
 ]
 repository = "https://github.com/camptocamp/pre-commit-merge-helm-values"
 dependencies = ["PyYAML", "ruamel.yaml"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 [build-system]
 requires = ["poetry-core==2.5.0"]
