@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2024-2026, camptocamp
+# Copyright (c) 2024-2027, camptocamp
 
 import argparse
 import os
